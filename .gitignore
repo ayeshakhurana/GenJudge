@@ -1,0 +1,20 @@
+# Node / Next.js
+frontend/node_modules
+frontend/.next
+frontend/.env*
+frontend/.vercel
+
+# Python / FastAPI
+backend/.venv
+backend/__pycache__
+backend/**/*.pyc
+backend/.env
+
+# macOS
+.DS_Store
+
+# Editor / misc
+.cursor
+.idea
+.vscode
+*.log
